@@ -1,0 +1,10 @@
+{
+  "version": "0.1.1",
+  "pub_date": "2026-12-20T14:55:45.993Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYndYblBtNnFZUWJYTWlCTGRFd1phV2krb3dNdUVaL2xRU0s0NGVDSXY5WXkvRmxjcVJhZS8vVDRrYUo1YnFHYzNMT3VMYmZYN3F2bFZWS2Z2Q2J5VTE5MlFwb3d6WGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc4NDAzCWZpbGU6RHJlYW1SUCBMYXVuY2hlcl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKMFhWNVdaam9iSmtZdjBvMGZlWmYrVUJsejRicVBCYVpBSEEzMC9vT202ZFBNSWNQZ3RuYUxlMm15ZHgvTlRDT0JGWDlYaFFxQU1Mc1FmVHRYZytTQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/Zeffect/dreamrp-versions/main/launcher/DreamRP-Launcher_0.1.1.exe"
+    }
+  }
+}
